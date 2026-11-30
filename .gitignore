@@ -1,0 +1,27 @@
+# Vivado / xsim build output
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+xsim.dir/
+.Xil/
+build/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+# MATLAB / Simulink
+slprj/
+*.slxc
+*.autosave
+*.asv
+# LTspice
+*.raw
+*.op.raw
+# CCS / editors
+Debug/
+Release/
+.vscode/
